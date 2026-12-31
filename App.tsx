@@ -1,11 +1,11 @@
 
 
-import TodosA from "./TodosA";
+import Todos from "./Todos"
 function App(){
   return(
     <>
     
-    <TodosA/>
+    <Todos/>
     </>
   )
 }
